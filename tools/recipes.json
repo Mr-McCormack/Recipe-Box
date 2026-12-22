@@ -2675,7 +2675,8 @@
    ]
   ],
   "notes": [
-   "You won't use all of the cream mixture; stop pouring just below the top layer of potatoes."
+   "Gluten-free as written. Grate the cheese from a block; some pre-shredded cheese has anticaking starch, so check the label if you use it.",
+   "Some cream mixture is left over. Don't pour it all in, or the dish turns soupy."
   ],
   "chart": {
    "pre": "Rack in middle; preheat oven to <b>350°F</b>.",
@@ -2751,7 +2752,397 @@
     ]
    ]
   },
+  "tags": [
+   "Christmas Dinner",
+   "Gluten-free"
+  ],
   "yield": "8–10 servings",
   "photo": "img/dauphinoise-potatoes.jpg"
+ },
+ {
+  "id": "roasted-brussels-sprouts-balsamic",
+  "title": "Roasted Brussels Sprouts with Balsamic Glaze",
+  "category": "Sides",
+  "tags": [
+   "Christmas Dinner",
+   "Gluten-free"
+  ],
+  "source": "Christmas Dinner 2026 menu",
+  "url": "",
+  "time": "About 45 min",
+  "ingredients": [
+   [
+    null,
+    [
+     "2 lb Brussels sprouts",
+     "3 Tbsp olive oil",
+     "¾ tsp salt",
+     "¼ tsp black pepper",
+     "½ cup balsamic vinegar",
+     "1 Tbsp honey"
+    ]
+   ]
+  ],
+  "steps": [
+   [
+    null,
+    [
+     "Heat the oven to 425°F and line a sheet pan with parchment.",
+     "Trim the stem ends of the sprouts, pull off any loose yellow leaves, and halve them.",
+     "Toss with the olive oil, salt, and pepper. Arrange cut side down with space between them.",
+     "Roast 25–30 minutes, until deeply browned on the cut sides and tender inside.",
+     "Meanwhile, simmer the balsamic vinegar and honey in a small saucepan over medium-low heat until reduced by about half and syrupy, 10–15 minutes. It thickens more as it cools.",
+     "Drizzle the glaze over the hot sprouts, toss, and serve."
+    ]
+   ]
+  ],
+  "notes": [
+   "Gluten-free as written. Making the glaze yourself avoids the thickeners some bottled glazes use.",
+   "Ventilate while the glaze simmers; reducing vinegar is pungent.",
+   "Roasts at the same temperature as the Honey-Roasted Carrots, so both pans can go in together on two racks. Swap racks halfway."
+  ],
+  "chart": {
+   "pre": "Preheat oven to <b>425°F</b>; line a sheet pan with parchment.",
+   "rows": [
+    "<b>2 lb</b> Brussels sprouts",
+    "<b>3 Tbsp</b> olive oil",
+    "<b>¾ tsp</b> salt",
+    "<b>¼ tsp</b> black pepper",
+    "<b>½ cup</b> balsamic vinegar",
+    "<b>1 Tbsp</b> honey"
+   ],
+   "ops": [
+    [
+     "trim; peel off yellow leaves; halve",
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     "toss; cut side down, spaced apart",
+     0,
+     3,
+     2,
+     2
+    ],
+    [
+     "roast 25–30 min until deeply browned",
+     0,
+     3,
+     3,
+     3
+    ],
+    [
+     "small saucepan, med-low: reduce by half until syrupy, 10–15 min",
+     4,
+     5,
+     1,
+     3
+    ],
+    [
+     "drizzle on hot sprouts; toss; serve",
+     0,
+     5,
+     4,
+     4
+    ]
+   ]
+  },
+  "yield": "8 servings"
+ },
+ {
+  "id": "honey-roasted-carrots",
+  "title": "Honey-Roasted Carrots",
+  "category": "Sides",
+  "tags": [
+   "Christmas Dinner",
+   "Gluten-free"
+  ],
+  "source": "Christmas Dinner 2026 menu",
+  "url": "",
+  "time": "About 45 min",
+  "ingredients": [
+   [
+    null,
+    [
+     "2 lb carrots",
+     "2 Tbsp olive oil",
+     "¾ tsp salt",
+     "¼ tsp black pepper",
+     "3 Tbsp honey",
+     "2 Tbsp butter, melted",
+     "1 tsp fresh thyme leaves (optional)",
+     "1 Tbsp fresh parsley, chopped"
+    ]
+   ]
+  ],
+  "steps": [
+   [
+    null,
+    [
+     "Heat the oven to 425°F and line a sheet pan with parchment.",
+     "Peel the carrots and cut them into sticks or thick diagonal slices of even size.",
+     "Toss with the olive oil, salt, and pepper and spread in a single layer with space between pieces.",
+     "Roast 20 minutes, until starting to brown at the edges.",
+     "Stir together the honey, melted butter, and thyme. Drizzle over the carrots and toss.",
+     "Roast 10 minutes more, until tender and caramelized. Watch closely; honey burns fast.",
+     "Toss with the glaze left on the pan and sprinkle with parsley."
+    ]
+   ]
+  ],
+  "notes": [
+   "Gluten-free as written.",
+   "Roasts at the same temperature as the Brussels sprouts, so both pans can go in together on two racks. Swap racks halfway."
+  ],
+  "chart": {
+   "pre": "Preheat oven to <b>425°F</b>; line a sheet pan with parchment.",
+   "rows": [
+    "<b>2 lb</b> carrots",
+    "<b>2 Tbsp</b> olive oil",
+    "<b>¾ tsp</b> salt",
+    "<b>¼ tsp</b> black pepper",
+    "<b>3 Tbsp</b> honey",
+    "<b>2 Tbsp</b> butter, melted",
+    "<b>1 tsp</b> thyme (optional)",
+    "<b>1 Tbsp</b> parsley, chopped"
+   ],
+   "ops": [
+    [
+     "peel; cut even sticks or diagonals",
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     "toss; single layer, spaced apart",
+     0,
+     3,
+     2,
+     2
+    ],
+    [
+     "roast 20 min until edges brown",
+     0,
+     3,
+     3,
+     3
+    ],
+    [
+     "stir together",
+     4,
+     6,
+     1,
+     3
+    ],
+    [
+     "drizzle on; toss; roast 10 min more (honey burns fast)",
+     0,
+     6,
+     4,
+     4
+    ],
+    [
+     "toss with pan glaze; sprinkle; serve",
+     0,
+     7,
+     5,
+     5
+    ]
+   ]
+  },
+  "yield": "8 servings"
+ },
+ {
+  "id": "texas-roadhouse-rolls",
+  "title": "Texas Roadhouse-Style Yeast Rolls",
+  "category": "Breads & Baking",
+  "tags": [
+   "Christmas Dinner"
+  ],
+  "source": "Christmas Dinner 2026 menu",
+  "url": "",
+  "time": "About 3½ hr (45 min hands-on)",
+  "ingredients": [
+   [
+    null,
+    [
+     "1 cup whole milk, warmed to 110°F",
+     "¼ cup warm water",
+     "2¼ tsp (1 packet) active dry yeast",
+     "1 tsp sugar",
+     "⅓ cup sugar",
+     "1 large egg, room temperature",
+     "3 Tbsp unsalted butter, melted",
+     "1½ tsp salt",
+     "4 cups all-purpose flour, plus extra for dusting",
+     "2 Tbsp unsalted butter, melted, for brushing"
+    ]
+   ]
+  ],
+  "steps": [
+   [
+    null,
+    [
+     "In a stand-mixer bowl, combine the warm milk, warm water, yeast, and 1 tsp sugar. Let sit 5 minutes, until foamy.",
+     "Add the ⅓ cup sugar, egg, melted butter, and salt. Add the flour one cup at a time, mixing until a soft dough forms. It should be slightly tacky but not stick to your fingers. Hold back the last ½ cup if the dough already feels soft.",
+     "Knead with the dough hook on medium-low (or by hand) about 7 minutes, until smooth and elastic.",
+     "Place in a greased bowl, cover, and let rise somewhere warm until doubled, about 1 hour.",
+     "Punch down. On a lightly floured counter, roll into a rectangle about 1 inch thick, fold it in half, and press it back to 1 inch thick. The fold gives the rolls their layers.",
+     "Cut into roughly 2-inch squares and place them close together on a parchment-lined sheet pan.",
+     "Cover loosely and let rise 40–45 minutes, until puffy and touching. Heat the oven to 350°F.",
+     "Bake 12–14 minutes, until just golden on top. Don't overbake; soft, pale tops are the goal.",
+     "Brush immediately with the melted butter. Serve with Cinnamon Honey Butter."
+    ]
+   ]
+  ],
+  "notes": [
+   "CONTAINS GLUTEN. Bake on their own pan, serve with their own utensils, and wipe the counter well after shaping.",
+   "Keep warm under a clean towel. To rewarm, give them 3–4 minutes in a turned-off oven that's still hot."
+  ],
+  "chart": {
+   "pre": "<b>Contains gluten.</b> Heat oven to <b>350°F</b> during the second rise. Serve with Cinnamon Honey Butter.",
+   "rows": [
+    "<b>1 cup</b> whole milk, 110°F",
+    "<b>¼ cup</b> warm water",
+    "<b>2¼ tsp</b> active dry yeast",
+    "<b>1 tsp</b> sugar",
+    "<b>⅓ cup</b> sugar",
+    "<b>1</b> egg, room temp",
+    "<b>3 Tbsp</b> butter, melted",
+    "<b>1½ tsp</b> salt",
+    "<b>4 cups</b> AP flour (hold back last ½ cup if soft)",
+    "<b>2 Tbsp</b> butter, melted"
+   ],
+   "ops": [
+    [
+     "sit 5 min until foamy",
+     0,
+     3,
+     1,
+     1
+    ],
+    [
+     "add",
+     0,
+     7,
+     2,
+     2
+    ],
+    [
+     "add 1 cup at a time to soft, slightly tacky dough",
+     0,
+     8,
+     3,
+     3
+    ],
+    [
+     "knead ~7 min until smooth",
+     0,
+     8,
+     4,
+     4
+    ],
+    [
+     "greased bowl; cover; rise ~1 hr until doubled",
+     0,
+     8,
+     5,
+     5
+    ],
+    [
+     "punch down; roll 1\" thick; fold; press back to 1\"",
+     0,
+     8,
+     6,
+     6
+    ],
+    [
+     "cut 2\" squares; set close on lined sheet; rise 40–45 min",
+     0,
+     8,
+     7,
+     7
+    ],
+    [
+     "bake 12–14 min, just golden",
+     0,
+     8,
+     8,
+     8
+    ],
+    [
+     "brush on right away",
+     0,
+     9,
+     9,
+     9
+    ]
+   ]
+  },
+  "yield": "About 24 rolls"
+ },
+ {
+  "id": "cinnamon-honey-butter",
+  "title": "Cinnamon Honey Butter",
+  "category": "Sauces, Dips & Spreads",
+  "tags": [
+   "Christmas Dinner",
+   "Gluten-free"
+  ],
+  "source": "Christmas Dinner 2026 menu",
+  "url": "",
+  "time": "5 min",
+  "ingredients": [
+   [
+    null,
+    [
+     "½ cup (1 stick) salted butter, softened",
+     "¼ cup honey",
+     "¼ cup powdered sugar",
+     "1 tsp ground cinnamon"
+    ]
+   ]
+  ],
+  "steps": [
+   [
+    null,
+    [
+     "Beat the butter, honey, powdered sugar, and cinnamon with a mixer until light and fluffy, about 2 minutes.",
+     "Serve at room temperature."
+    ]
+   ]
+  ],
+  "notes": [
+   "Gluten-free, but it picks up crumbs once people start spreading it on rolls. Set out a separate plain butter dish for the gluten-free guest.",
+   "Made for the Texas Roadhouse-Style Yeast Rolls."
+  ],
+  "chart": {
+   "pre": "",
+   "rows": [
+    "<b>½ cup</b> salted butter, softened",
+    "<b>¼ cup</b> honey",
+    "<b>¼ cup</b> powdered sugar",
+    "<b>1 tsp</b> ground cinnamon"
+   ],
+   "ops": [
+    [
+     "beat ~2 min until light &amp; fluffy",
+     0,
+     3,
+     1,
+     1
+    ],
+    [
+     "serve at room temp",
+     0,
+     3,
+     2,
+     2
+    ]
+   ]
+  },
+  "yield": "About 1 cup"
  }
 ]

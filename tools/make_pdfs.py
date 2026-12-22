@@ -77,7 +77,7 @@ def chart_table(c, W, fs, pad, ingw):
     from reportlab.pdfbase.pdfmetrics import stringWidth
     def longest(h):
         ws=re.split(r"\s+",plain(h))
-        return max(stringWidth(w,'Fira-B',fs) for w in ws if w)+5
+        return max(stringWidth(w,'Fira-B',fs) for w in ws if w)+9
     minw=[0.0]*(ncol+1); wts=[0.0]*(ncol+1)
     for t,r0,r1,c0,c1 in ops:
         span=c1-c0+1; L=stringWidth(plain(t),'Fira',fs)
