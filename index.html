@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Recipe Box">
+<meta name="theme-color" content="#f6f1e7">
+<title>McCormack Recipe Box</title>
+<style>
+:root{
+  --paper:#f6f1e7; --card:#fffdf8; --ink:#2b2622; --muted:#7a6f63; --line:#d9cfbf;
+  --accent:#9b4a2c; --accent-soft:#f3e3d6; --tan:#f1ebdf; --done:#b7ad9f;
+  --serif: "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans: system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --paper:#1d1a17; --card:#26221e; --ink:#efe7db; --muted:#a89c8d; --line:#3d362f;
+    --accent:#e08a62; --accent-soft:#3a2a21; --tan:#2e2924; --done:#6d655b; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.5 var(--sans)}
+a{color:var(--accent)}
+button{font:inherit;color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:16px 18px 60px}
+header.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:6px 0 14px}
+header.top h1{font:700 30px/1.1 var(--serif);margin:0;flex:1 1 auto;letter-spacing:.2px}
+header.top h1 a{color:inherit;text-decoration:none}
+.search{width:100%;padding:14px 16px;font-size:18px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
+.search:focus{outline:2px solid var(--accent);border-color:transparent}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 18px}
+.chip{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:7px 14px;font-size:15px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.rcard{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 16px 14px;position:relative;transition:transform .08s}
+.rcard:active{transform:scale(.985)}
+.rcard .ph{display:block;width:calc(100% + 32px);margin:-16px -16px 12px;aspect-ratio:16/9;object-fit:cover;border-radius:14px 14px 0 0}
+.rhead .hero{width:100%;max-width:520px;aspect-ratio:3/2;object-fit:cover;border-radius:14px;margin:8px 0 4px;display:block}
+.rcard .cat{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.rcard h3{font:700 21px/1.2 var(--serif);margin:4px 0 6px}
+.rcard .m{font-size:14px;color:var(--muted)}
+.empty{color:var(--muted);padding:30px 0;text-align:center}
+.count{color:var(--muted);font-size:14px;margin:-6px 0 10px}
+
+/* recipe page */
+.back{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:600;padding:8px 0}
+.rhead h2{font:700 34px/1.12 var(--serif);margin:6px 0 6px}
+.rhead .m{color:var(--muted);font-size:15px}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px;position:sticky;top:0;z-index:5;background:var(--paper);padding:8px 0;border-bottom:1px solid var(--line)}
+.tbtn{border:1.5px solid var(--line);background:var(--card);border-radius:10px;padding:9px 13px;font-size:15px;cursor:pointer;text-decoration:none;color:var(--ink);display:inline-flex;align-items:center;gap:6px}
+.tbtn[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.seg{display:inline-flex;border:1.5px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{border:0;background:var(--card);padding:9px 14px;font-size:15px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--accent);color:#fff}
+.cols{display:grid;grid-template-columns:minmax(260px,1fr) 1.6fr;gap:28px;margin-top:14px}
+@media (max-width:760px){.cols{grid-template-columns:1fr}}
+h4{font:700 22px/1.2 var(--serif);margin:10px 0 8px}
+.grp{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:14px 0 4px}
+ul.ing{list-style:none;margin:0;padding:0}
+ul.ing li{display:flex;gap:12px;align-items:flex-start;padding:9px 4px;border-bottom:1px dashed var(--line);cursor:pointer;user-select:none}
+ul.ing li .bx{flex:0 0 22px;height:22px;border:2px solid var(--muted);border-radius:6px;margin-top:2px;display:grid;place-items:center;font-size:15px;font-weight:700;color:#fff;line-height:1}
+ul.ing li.on{color:var(--done)}
+ul.ing li.on span:last-child{text-decoration:line-through}
+ul.ing li.on .bx{background:var(--accent);border-color:var(--accent)}
+ol.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding:12px 12px 12px 50px;border-radius:12px;margin:4px 0;cursor:pointer;font-size:18px;line-height:1.55}
+ol.steps li::before{content:counter(s);position:absolute;left:10px;top:11px;width:30px;height:30px;border-radius:50%;background:var(--tan);display:grid;place-items:center;font-weight:700;font-size:15px}
+ol.steps li.cur{background:var(--accent-soft);outline:2px solid var(--accent)}
+ol.steps li.cur::before{background:var(--accent);color:#fff}
+ol.steps li.past{color:var(--done)}
+.notes{background:var(--tan);border-left:4px solid var(--accent);border-radius:8px;padding:12px 16px;margin-top:18px;font-size:16px}
+.notes ul{margin:6px 0 0;padding-left:20px}
+.hint{font-size:13px;color:var(--muted);margin-top:4px}
+
+/* chart */
+.pre{background:var(--tan);border-radius:10px;padding:10px 14px;margin:14px 0 10px;font-size:16px}
+.chartwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:10px;border:1px solid var(--line);background:var(--card)}
+table.cfe{border-collapse:collapse;min-width:100%;font-size:15.5px}
+table.cfe td{border:1px solid var(--line);padding:9px 10px;vertical-align:middle;min-width:92px}
+table.cfe td.i{background:var(--tan);min-width:180px;cursor:pointer}
+table.cfe td.i.on{color:var(--done);text-decoration:line-through}
+table.cfe td.o{text-align:center;cursor:pointer}
+table.cfe td.o.on{background:var(--accent-soft);color:var(--done)}
+.post{margin-top:10px;font-size:15px;color:var(--muted)}
+.src{margin-top:22px;font-size:14px;color:var(--muted)}
+footer{margin-top:40px;color:var(--muted);font-size:13px;text-align:center}
+.awake-on{background:#2e7d32 !important;color:#fff !important;border-color:#2e7d32 !important}
+
+@media print{
+  .toolbar,.back,header.top,footer,.hint{display:none !important}
+  body{background:#fff;color:#000;font-size:12pt}
+  .cols{grid-template-columns:1fr 1.6fr}
+  ul.ing li{padding:3px 0}
+  ol.steps li{padding:4px 0 4px 34px;font-size:12pt}
+  .chartwrap{overflow:visible;border:0}
+}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<script src="recipes.js"></script>
+<script>
+(function(){
+const R = window.RECIPES || [];
+const app = document.getElementById('app');
+const byId = Object.fromEntries(R.map(r=>[r.id,r]));
+const cats = [...new Set(R.map(r=>r.category))].sort();
+const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const plain = h => h.replace(/<[^>]+>/g,'').replace(/&amp;/g,'&');
+const store = {
+  get(k,d){ try{ const v=localStorage.getItem(k); return v==null?d:JSON.parse(v);}catch(e){return d;} },
+  set(k,v){ try{ localStorage.setItem(k,JSON.stringify(v)); }catch(e){} }
+};
+let state = { q:'', cat: store.get('rb.cat','All') };
+let wakeLock = null;
+
+function meta(r){ return [r.source, r.yield, r.time].filter(Boolean).join(' · '); }
+
+function home(){
+  document.title = 'McCormack Recipe Box';
+  app.innerHTML = `
+  <header class="top"><h1><a href="#/">Recipe Box</a></h1></header>
+  <input class="search" id="q" type="search" placeholder="Search recipes or ingredients…" value="${esc(state.q)}" autocomplete="off">
+  <div class="chips" id="chips">${['All',...cats].map(c=>`<button class="chip" data-c="${esc(c)}" aria-pressed="${c===state.cat}">${esc(c)}</button>`).join('')}</div>
+  <div class="count" id="count"></div>
+  <div class="grid" id="grid"></div>
+  <footer>${R.length} recipes · Tap a recipe, then use Chart or List view.</footer>`;
+  const q = document.getElementById('q');
+  q.addEventListener('input', ()=>{ state.q=q.value; renderGrid(); });
+  document.getElementById('chips').addEventListener('click', e=>{
+    const b=e.target.closest('.chip'); if(!b) return;
+    state.cat=b.dataset.c; store.set('rb.cat',state.cat);
+    document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed', x===b));
+    renderGrid();
+  });
+  renderGrid();
+}
+
+function hay(r){
+  return (r.title+' '+r.source+' '+r.category+' '+r.ingredients.map(g=>g[1].join(' ')).join(' ')).toLowerCase();
+}
+function renderGrid(){
+  const terms = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+  const list = R.filter(r => (state.cat==='All'||r.category===state.cat) && terms.every(t=>hay(r).includes(t)))
+                .sort((a,b)=>a.title.localeCompare(b.title));
+  document.getElementById('count').textContent = list.length===R.length ? '' : `${list.length} of ${R.length}`;
+  document.getElementById('grid').innerHTML = list.length ? list.map(r=>`
+    <a class="rcard" href="#/r/${r.id}">${r.photo?`<img class="ph" src="${r.photo}" alt="" loading="lazy">`:''}
+      <div class="cat">${esc(r.category)}</div>
+      <h3>${esc(r.title)}</h3>
+      <div class="m">${esc([r.yield, r.time].filter(Boolean).join(' · '))}</div>
+    </a>`).join('') : `<div class="empty">No recipes match.</div>`;
+}
+
+function chartHTML(r){
+  const c=r.chart, rows=c.rows, ops=c.ops, n=rows.length;
+  const ncol=Math.max(...ops.map(o=>o[4]));
+  const first=rows.map((_,i)=>Math.min(...ops.filter(o=>o[1]<=i&&i<=o[2]).map(o=>o[3])));
+  let h='<table class="cfe">';
+  for(let i=0;i<n;i++){
+    h+='<tr>';
+    h+=`<td class="i" data-k="i${i}" colspan="${first[i]}">${rows[i]}</td>`;
+    for(let col=first[i]; col<=ncol; col++){
+      const k=ops.findIndex(o=>o[1]===i&&o[3]===col);
+      if(k>=0){ const o=ops[k]; h+=`<td class="o" data-k="o${k}" rowspan="${o[2]-o[1]+1}" colspan="${o[4]-o[3]+1}">${o[0]}</td>`; }
+    }
+    h+='</tr>';
+  }
+  return h+'</table>';
+}
+
+function recipe(id){
+  const r=byId[id]; if(!r){ location.hash='#/'; return; }
+  document.title = r.title+' · Recipe Box';
+  const view = store.get('rb.view','list');
+  const ck = store.get('rb.ck.'+id,{});
+  let stepNo=0;
+  const ing = r.ingredients.map(([g,items],gi)=>(g?`<div class="grp">${esc(g)}</div>`:'')+
+     `<ul class="ing">${items.map((t,ii)=>{const k=`g${gi}-${ii}`;return `<li data-k="${k}" class="${ck[k]?'on':''}"><span class="bx">${ck[k]?'✓':''}</span><span>${esc(t)}</span></li>`}).join('')}</ul>`).join('');
+  const steps = r.steps.map(([g,list])=>(g?`<div class="grp">${esc(g)}</div>`:'')+
+     `<ol class="steps" style="counter-reset:s ${stepNo}">${list.map(t=>`<li data-s="${stepNo++}">${esc(t)}</li>`).join('')}</ol>`).join('');
+  const notes = r.notes.length?`<div class="notes"><b>Notes</b><ul>${r.notes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul></div>`:'';
+  app.innerHTML = `
+    <a class="back" href="#/">← All recipes</a>
+    <div class="rhead"><h2>${esc(r.title)}</h2><div class="m">${esc(meta(r))}</div>${r.photo?`<img class="hero" src="${r.photo}" alt="${esc(r.title)}">`:''}</div>
+    <div class="toolbar">
+      <div class="seg"><button data-v="list" aria-pressed="${view==='list'}">List</button><button data-v="chart" aria-pressed="${view==='chart'}">Chart</button></div>
+      <button class="tbtn" id="awake" title="Keep the screen from sleeping">☀︎ Keep awake</button>
+      <button class="tbtn" id="reset" title="Clear checkmarks">↺ Reset</button>
+      <a class="tbtn" href="pdf/${r.id}.pdf" target="_blank" rel="noopener">Full PDF</a>
+      <a class="tbtn" href="pdf/${r.id}-card-4x6.pdf" target="_blank" rel="noopener">4×6 card</a>
+    </div>
+    <div id="body"></div>`;
+  const body=document.getElementById('body');
+  function draw(v){
+    store.set('rb.view',v);
+    document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));
+    if(v==='chart'){
+      body.innerHTML = (r.chart.pre?`<div class="pre"><b>First:</b> ${r.chart.pre}</div>`:'<div style="height:12px"></div>')+
+        `<div class="chartwrap">${chartHTML(r)}</div>`+
+        (r.chart.post?`<div class="post"><b>Tip:</b> ${esc(r.chart.post)}</div>`:'')+
+        `<div class="hint">Read left to right. Tap a box to mark it done.</div>`+notes+src();
+      const cc=store.get('rb.cc.'+id,{});
+      body.querySelectorAll('td[data-k]').forEach(td=>{ if(cc[td.dataset.k]) td.classList.add('on');
+        td.addEventListener('click',()=>{ const k=td.dataset.k; cc[k]=!cc[k]; td.classList.toggle('on',cc[k]); store.set('rb.cc.'+id,cc); }); });
+    } else {
+      body.innerHTML = `<div class="cols"><section><h4>Ingredients</h4>${ing}<div class="hint">Tap to check off.</div></section>
+        <section><h4>Instructions</h4>${steps}<div class="hint">Tap a step to mark where you are.</div></section></div>`+notes+src();
+      body.querySelectorAll('ul.ing li').forEach(li=>li.addEventListener('click',()=>{
+        const k=li.dataset.k; ck[k]=!ck[k]; li.classList.toggle('on',ck[k]); li.querySelector('.bx').textContent=ck[k]?'✓':''; store.set('rb.ck.'+id,ck); }));
+      const cur=store.get('rb.step.'+id,-1);
+      const all=[...body.querySelectorAll('ol.steps li')];
+      const mark=s=>all.forEach(li=>{const n=+li.dataset.s; li.classList.toggle('cur',n===s); li.classList.toggle('past',n<s);});
+      mark(cur);
+      all.forEach(li=>li.addEventListener('click',()=>{ let s=+li.dataset.s; if(store.get('rb.step.'+id,-1)===s) s=-1; store.set('rb.step.'+id,s); mark(s); }));
+    }
+  }
+  function src(){ return `<div class="src">Source: ${r.url?`<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.source)}</a>`:esc(r.source)}</div>`; }
+  document.querySelector('.seg').addEventListener('click',e=>{const b=e.target.closest('button'); if(b) draw(b.dataset.v);});
+  document.getElementById('reset').addEventListener('click',()=>{
+    ['rb.ck.','rb.cc.','rb.step.'].forEach(p=>{try{localStorage.removeItem(p+id)}catch(e){}});
+    for(const k in ck) delete ck[k];
+    draw(store.get('rb.view','list'));
+  });
+  const aw=document.getElementById('awake');
+  if(!('wakeLock' in navigator)){ aw.style.display='none'; }
+  else {
+    if(wakeLock) aw.classList.add('awake-on');
+    aw.addEventListener('click', async ()=>{
+      try{
+        if(wakeLock){ await wakeLock.release(); wakeLock=null; aw.classList.remove('awake-on'); }
+        else { wakeLock=await navigator.wakeLock.request('screen'); aw.classList.add('awake-on');
+               wakeLock.addEventListener('release',()=>{ wakeLock=null; const b=document.getElementById('awake'); if(b) b.classList.remove('awake-on'); }); }
+      }catch(e){ aw.textContent='Keep awake unavailable'; }
+    });
+  }
+  draw(view);
+  window.scrollTo(0,0);
+}
+
+document.addEventListener('visibilitychange', async ()=>{
+  if(document.visibilityState==='visible' && document.getElementById('awake')?.classList.contains('awake-on') && !wakeLock){
+    try{ wakeLock=await navigator.wakeLock.request('screen'); }catch(e){}
+  }
+});
+
+function route(){
+  const m=location.hash.match(/^#\/r\/([\w-]+)/);
+  if(m) recipe(m[1]); else home();
+}
+window.addEventListener('hashchange',route);
+route();
+})();
+</script>
+</body>
+</html>
