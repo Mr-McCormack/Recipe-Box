@@ -3144,5 +3144,139 @@
    ]
   },
   "yield": "About 1 cup"
+ },
+ {
+  "id": "soft-cut-out-sugar-cookies",
+  "title": "Soft Cut-Out Sugar Cookies",
+  "category": "Desserts",
+  "source": "Sally's Baking Addiction",
+  "url": "https://sallysbakingaddiction.com/best-sugar-cookies/",
+  "time": "Prep 40 min · Bake 12 min · Total 3 hr (with chilling)",
+  "ingredients": [
+   [
+    "Cookies",
+    [
+     "2¼ cups (281 g) all-purpose flour, spooned and leveled, plus more for rolling",
+     "½ tsp baking powder",
+     "¼ tsp salt",
+     "¾ cup (12 Tbsp / 170 g) unsalted butter, softened to room temperature",
+     "¾ cup (150 g) granulated sugar",
+     "1 large egg, room temperature",
+     "2 tsp pure vanilla extract",
+     "¼ tsp almond extract (optional, but makes the flavor outstanding)"
+    ]
+   ],
+   [
+    "For decorating",
+    [
+     "Royal icing, easy glaze icing, or cookie buttercream",
+     "Assorted sprinkles"
+    ]
+   ]
+  ],
+  "steps": [
+   [
+    null,
+    [
+     "In a medium bowl, whisk the flour, baking powder, and salt. Set aside.",
+     "In a large bowl, beat the butter and sugar on high speed until light and creamy, about 3 minutes. Add the egg, vanilla, and almond extract and beat on high until combined, about 1 minute, scraping the bowl as needed. Add the dry ingredients and mix on low until combined. The dough should be soft; if it's too sticky to roll, beat in 1 more Tbsp flour.",
+     "Divide the dough in half. Put each half on lightly floured parchment or a silicone mat and roll with a floured rolling pin to an even ¼ inch thick (any shape is fine).",
+     "Lightly flour one rolled portion and stack the other (still on its parchment) on top. Cover tightly and refrigerate at least 2 hours and up to 2 days.",
+     "Heat the oven to 350°F (177°C) and line baking sheets with parchment or silicone mats.",
+     "Take out the top sheet of dough and cut into shapes. Gather and reroll the scraps until all the dough is used, then repeat with the second sheet. Place cookies 3 inches apart on the sheets.",
+     "Bake 11–12 minutes, until the edges are very lightly browned and set (rotate the pans halfway if your oven has hot spots). Cool on the sheet 5 minutes, then move to a rack to cool completely.",
+     "Decorate the cooled cookies with icing (tint with gel food coloring if you like) and sprinkles. Serve right away or let the icing set first."
+    ]
+   ]
+  ],
+  "notes": [
+   "Room-temperature butter is essential: it should be cool to the touch. Dough that's too sticky usually means the butter was too soft.",
+   "Flavor swaps: use ½ tsp almond extract for more flavor, or replace it with 1 tsp maple, coconut, lemon, or peppermint extract, or 1 tsp pumpkin pie spice or cinnamon. With lemon extract, add 1 Tbsp lemon zest.",
+   "Storage: plain or iced cookies keep covered at room temperature 5 days or in the fridge 10 days. With buttercream, 1 day at room temperature or 5 days in the fridge.",
+   "Freezing: baked cookies (icing fully set, layered between parchment) freeze up to 3 months. Dough discs freeze up to 3 months; thaw overnight in the fridge, rest 1 hour at room temperature, roll, then chill 1 hour before cutting.",
+   "To double, double everything and divide the dough into 3 or 4 portions to roll."
+  ],
+  "chart": {
+   "pre": "Oven <b>350°F (177°C)</b> once the dough has chilled; line baking sheets. Butter &amp; egg at room temp.",
+   "rows": [
+    "<b>2¼ cups</b> (281 g) AP flour",
+    "<b>½ tsp</b> baking powder",
+    "<b>¼ tsp</b> salt",
+    "<b>¾ cup</b> (170 g) butter, room temp",
+    "<b>¾ cup</b> (150 g) sugar",
+    "<b>1</b> egg, room temp",
+    "<b>2 tsp</b> vanilla extract",
+    "<b>¼ tsp</b> almond extract (optional)",
+    "Icing of your choice",
+    "Sprinkles"
+   ],
+   "ops": [
+    [
+     "whisk; set aside",
+     0,
+     2,
+     1,
+     2
+    ],
+    [
+     "beat on high ~3 min until creamy",
+     3,
+     4,
+     1,
+     1
+    ],
+    [
+     "beat on high ~1 min; scrape bowl",
+     3,
+     7,
+     2,
+     2
+    ],
+    [
+     "mix on low (+1 Tbsp flour if sticky)",
+     0,
+     7,
+     3,
+     3
+    ],
+    [
+     "halve; roll each ¼\" thick on floured parchment",
+     0,
+     7,
+     4,
+     4
+    ],
+    [
+     "stack; cover; chill 2 hr–2 days",
+     0,
+     7,
+     5,
+     5
+    ],
+    [
+     "cut shapes; reroll scraps; 3\" apart on sheets",
+     0,
+     7,
+     6,
+     6
+    ],
+    [
+     "bake 11–12 min, edges barely brown; cool 5 min, then rack",
+     0,
+     7,
+     7,
+     7
+    ],
+    [
+     "decorate when fully cool",
+     0,
+     9,
+     8,
+     8
+    ]
+   ]
+  },
+  "yield": "About 24 cookies (3–4 inch)",
+  "photo": "img/soft-cut-out-sugar-cookies.jpg"
  }
 ]
