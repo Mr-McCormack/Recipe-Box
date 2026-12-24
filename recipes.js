@@ -3402,5 +3402,148 @@ window.RECIPES = [
   },
   "yield": "10 servings",
   "photo": "img/crock-pot-breakfast-casserole.jpg"
+ },
+ {
+  "id": "sausage-rolls",
+  "title": "Best Sausage Rolls at Home",
+  "category": "Appetizers & Snacks",
+  "source": "Instagram (@tommllette)",
+  "url": "",
+  "time": "About 1¼ hr",
+  "ingredients": [
+   [
+    "Filling",
+    [
+     "1 kg (2.2 lb) pork mince/ground pork, 30% fat, very cold",
+     "16 g salt (about 2¾ tsp table salt)",
+     "100 g (about 7 Tbsp) ice-cold water",
+     "1 tsp bicarb (baking soda)",
+     "80 g (about 1⅓ cups) panko",
+     "16 g (about 2 Tbsp) cornflour (cornstarch)",
+     "1½ tsp white pepper",
+     "¼ tsp nutmeg",
+     "½ tsp dried sage",
+     "¾ tsp MSG (optional)",
+     "160 ml (⅔ cup) cold water"
+    ]
+   ],
+   [
+    "Pastry & glaze",
+    [
+     "4 ready-rolled all-butter puff pastry sheets (320 g each, UK size)",
+     "1 egg + 2 Tbsp milk, beaten, for egg wash"
+    ]
+   ]
+  ],
+  "steps": [
+   [
+    null,
+    [
+     "Mix the salt into the cold pork and chill 10 minutes.",
+     "In a bowl, mix the panko, cornflour, white pepper, nutmeg, sage, and MSG. Stir in the 160 ml cold water and let it soak.",
+     "Dissolve the bicarb in the ice-cold water.",
+     "Blitz the pork in a food processor, pouring in the bicarb water gradually, until it's a smooth, sticky paste. Keep everything as cold as possible so the fat doesn't melt.",
+     "Add the soaked panko mixture and pulse until just combined.",
+     "Spoon the filling into a piping bag (or a zip-top bag with a corner snipped).",
+     "Pipe the filling along the pastry, 5 rolls per sheet. Brush the edge lightly with egg wash, wrap the pastry around, and seal with your fingers.",
+     "Chill the rolls 20 minutes.",
+     "Brush with egg wash and score 2–3 slashes on top to let steam out.",
+     "Bake at 180°C fan (350°F convection, or about 375°F in a regular oven) for about 20 minutes, until puffed and deep golden."
+    ]
+   ]
+  ],
+  "notes": [
+   "The original post skips step 6; filling a piping bag is the usual way to get the filling onto the pastry.",
+   "UK ready-rolled sheets are about 35×23 cm (14×9 in). US puff pastry sheets are smaller, so you may need about 6 sheets and will get fewer rolls per sheet.",
+   "Keep the pork and water ice-cold the whole time so the fat stays solid; that's what keeps the filling juicy."
+  ],
+  "chart": {
+   "pre": "Keep everything <b>ice-cold</b>. Oven <b>180°C fan</b> (350°F convection / ~375°F regular).",
+   "rows": [
+    "<b>1 kg</b> pork mince, 30% fat, cold",
+    "<b>16 g</b> salt",
+    "<b>100 g</b> ice-cold water",
+    "<b>1 tsp</b> baking soda",
+    "<b>80 g</b> panko",
+    "<b>16 g</b> cornstarch",
+    "<b>1½ tsp</b> white pepper, <b>¼ tsp</b> nutmeg, <b>½ tsp</b> sage, <b>¾ tsp</b> MSG (optional)",
+    "<b>160 ml</b> cold water",
+    "<b>4</b> puff pastry sheets (320 g)",
+    "<b>1</b> egg + <b>2 Tbsp</b> milk, beaten"
+   ],
+   "ops": [
+    [
+     "mix; chill 10 min",
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     "dissolve",
+     2,
+     3,
+     1,
+     1
+    ],
+    [
+     "blitz, pouring water in gradually, to a smooth sticky paste",
+     0,
+     3,
+     2,
+     2
+    ],
+    [
+     "mix",
+     4,
+     6,
+     1,
+     1
+    ],
+    [
+     "stir in; soak",
+     4,
+     7,
+     2,
+     2
+    ],
+    [
+     "add; pulse just to combine; into piping bag",
+     0,
+     7,
+     3,
+     3
+    ],
+    [
+     "pipe on pastry (5 per sheet); egg-wash edge; roll &amp; seal",
+     0,
+     9,
+     4,
+     4
+    ],
+    [
+     "chill 20 min",
+     0,
+     9,
+     5,
+     5
+    ],
+    [
+     "brush with egg wash; score 2–3 slashes",
+     0,
+     9,
+     6,
+     6
+    ],
+    [
+     "bake ~20 min until golden",
+     0,
+     9,
+     7,
+     7
+    ]
+   ]
+  },
+  "yield": "About 20 rolls (5 per pastry sheet)"
  }
 ];
