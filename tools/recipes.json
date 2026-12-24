@@ -3278,5 +3278,128 @@
   },
   "yield": "About 24 cookies (3–4 inch)",
   "photo": "img/soft-cut-out-sugar-cookies.jpg"
+ },
+ {
+  "id": "crock-pot-breakfast-casserole",
+  "title": "Crock Pot Overnight Breakfast Casserole",
+  "category": "Breakfast",
+  "source": "Steph Real Life (Steph Gigliotti)",
+  "url": "https://www.stephreallife.com/overnight-crock-pot-breakfast-casserole/",
+  "time": "Prep 15 min · Cook 7–8 hr on LOW",
+  "ingredients": [
+   [
+    null,
+    [
+     "Nonstick cooking spray (for a 6-qt or larger crock pot)",
+     "1 lb breakfast sausage",
+     "30–32 oz bag frozen shredded or diced hash brown potatoes",
+     "1 tsp salt, or to taste, divided",
+     "½ tsp black pepper, divided",
+     "2 cups shredded cheddar cheese, divided",
+     "12 large eggs",
+     "1 cup milk",
+     "⅓ cup plain Greek yogurt or sour cream (optional)",
+     "1 tsp garlic powder",
+     "1 tsp onion powder",
+     "½ tsp paprika (optional)",
+     "Sliced green onions, for garnish (optional)"
+    ]
+   ]
+  ],
+  "steps": [
+   [
+    null,
+    [
+     "In a skillet over medium heat, cook the sausage, breaking it into crumbles as it browns. Drain excess grease and set aside.",
+     "Spray the inside of a 6-quart crock pot with nonstick spray.",
+     "Spread the frozen hash browns evenly over the bottom and season with some of the salt and pepper. Sprinkle the sausage evenly over the potatoes, then top with 1 cup of the cheese.",
+     "In a large bowl, whisk the eggs, milk, Greek yogurt or sour cream (if using), garlic powder, onion powder, paprika, and the rest of the salt and pepper until well combined.",
+     "Slowly pour the egg mixture evenly over the potatoes, sausage, and cheese.",
+     "Cover and cook on LOW 7–8 hours, until the eggs are completely set in the center. Times vary by crock pot.",
+     "During the last 15–20 minutes, sprinkle the remaining 1 cup cheese over the top, cover, and let it melt.",
+     "Garnish with green onions if you like, scoop into portions, and serve."
+    ]
+   ]
+  ],
+  "notes": [
+   "Great for Christmas morning: assemble the night before and it's ready when everyone wakes up.",
+   "About 353 calories per serving (10 servings)."
+  ],
+  "chart": {
+   "pre": "Spray a <b>6-qt (or larger) crock pot</b> with nonstick spray.",
+   "rows": [
+    "<b>1 lb</b> breakfast sausage",
+    "<b>30–32 oz</b> frozen hash browns",
+    "Some of the <b>1 tsp</b> salt &amp; <b>½ tsp</b> pepper",
+    "<b>1 cup</b> shredded cheddar",
+    "<b>12</b> large eggs",
+    "<b>1 cup</b> milk",
+    "<b>⅓ cup</b> Greek yogurt or sour cream (optional)",
+    "Rest of the salt &amp; pepper",
+    "<b>1 tsp</b> each garlic &amp; onion powder; <b>½ tsp</b> paprika (optional)",
+    "<b>1 cup</b> shredded cheddar",
+    "Green onions, sliced (optional)"
+   ],
+   "ops": [
+    [
+     "skillet, medium: brown &amp; crumble; drain",
+     0,
+     0,
+     1,
+     2
+    ],
+    [
+     "spread in crock pot; season",
+     1,
+     2,
+     1,
+     2
+    ],
+    [
+     "layer: sausage over potatoes, then cheese",
+     0,
+     3,
+     3,
+     3
+    ],
+    [
+     "whisk well",
+     4,
+     8,
+     1,
+     3
+    ],
+    [
+     "pour slowly over the layers",
+     0,
+     8,
+     4,
+     4
+    ],
+    [
+     "cover; LOW 7–8 hr until center is set",
+     0,
+     8,
+     5,
+     5
+    ],
+    [
+     "sprinkle on for last 15–20 min; cover to melt",
+     0,
+     9,
+     6,
+     6
+    ],
+    [
+     "garnish; scoop &amp; serve",
+     0,
+     10,
+     7,
+     7
+    ]
+   ]
+  },
+  "yield": "10 servings",
+  "photo": "img/crock-pot-breakfast-casserole.jpg"
  }
 ]
