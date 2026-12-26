@@ -3544,5 +3544,137 @@
    ]
   },
   "yield": "About 20 rolls (5 per pastry sheet)"
+ },
+ {
+  "id": "beef-stroganoff",
+  "title": "Beef Stroganoff",
+  "category": "Main Dishes",
+  "source": "Vivaldi (Instagram @restovivaldi)",
+  "url": "",
+  "time": "About 40 min",
+  "ingredients": [
+   [
+    null,
+    [
+     "26 oz strip loin steak, sliced into thin pieces",
+     "Salt and pepper, to season",
+     "2 Tbsp olive oil, for frying",
+     "2 small onions, sliced",
+     "16 oz mushrooms, sliced",
+     "2 Tbsp Dijon mustard",
+     "2 Tbsp butter",
+     "4 Tbsp flour",
+     "2 Tbsp Worcestershire sauce",
+     "3 cups beef stock",
+     "3 Tbsp sour cream",
+     "½ cup chopped Italian (flat-leaf) parsley",
+     "Buttered egg pasta (such as pappardelle), for serving"
+    ]
+   ]
+  ],
+  "steps": [
+   [
+    null,
+    [
+     "Season the beef with salt and pepper.",
+     "Sear the beef slices in a skillet with the olive oil, then remove them from the pan.",
+     "Add the onions to the same skillet and cook until softened.",
+     "Add the mushrooms and cook through.",
+     "Stir in the Dijon mustard.",
+     "Add the butter.",
+     "Add the flour and cook 1 minute.",
+     "Add the Worcestershire sauce and beef stock.",
+     "Bring to a boil and let it thicken.",
+     "Return the beef to the pan and stir in the sour cream and parsley.",
+     "Serve over buttered egg pasta."
+    ]
+   ]
+  ],
+  "notes": [
+   "Sear the beef in batches so it browns instead of steaming, and keep it brief; it finishes cooking when it goes back into the sauce.",
+   "The post doesn't give a pasta amount; about 1 lb egg noodles or pappardelle is typical for this much sauce."
+  ],
+  "chart": {
+   "pre": "One large skillet.",
+   "rows": [
+    "<b>26 oz</b> strip loin, thinly sliced (salt &amp; pepper)",
+    "<b>2 Tbsp</b> olive oil",
+    "<b>2</b> small onions, sliced",
+    "<b>16 oz</b> mushrooms, sliced",
+    "<b>2 Tbsp</b> Dijon mustard",
+    "<b>2 Tbsp</b> butter",
+    "<b>4 Tbsp</b> flour",
+    "<b>2 Tbsp</b> Worcestershire + <b>3 cups</b> beef stock",
+    "<b>3 Tbsp</b> sour cream",
+    "<b>½ cup</b> Italian parsley, chopped",
+    "Buttered egg pasta"
+   ],
+   "ops": [
+    [
+     "season; sear in batches; remove from pan",
+     0,
+     1,
+     1,
+     6
+    ],
+    [
+     "same skillet: cook until soft",
+     2,
+     2,
+     1,
+     1
+    ],
+    [
+     "add; cook through",
+     2,
+     3,
+     2,
+     2
+    ],
+    [
+     "stir in",
+     2,
+     4,
+     3,
+     3
+    ],
+    [
+     "add; melt",
+     2,
+     5,
+     4,
+     4
+    ],
+    [
+     "sprinkle in; cook 1 min",
+     2,
+     6,
+     5,
+     5
+    ],
+    [
+     "stir in; boil until thickened",
+     2,
+     7,
+     6,
+     6
+    ],
+    [
+     "return beef; stir in",
+     0,
+     9,
+     7,
+     7
+    ],
+    [
+     "serve over",
+     0,
+     10,
+     8,
+     8
+    ]
+   ]
+  },
+  "yield": "About 4–6 servings"
  }
 ]
