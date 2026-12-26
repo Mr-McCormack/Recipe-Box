@@ -3677,5 +3677,116 @@ window.RECIPES = [
    ]
   },
   "yield": "About 4–6 servings"
+ },
+ {
+  "id": "honey-sandwich-bread",
+  "title": "Honey Sandwich Bread (2 Loaves)",
+  "category": "Breads & Baking",
+  "source": "Instagram recipe",
+  "url": "",
+  "time": "About 3½ hr (plus 1 hr cooling)",
+  "ingredients": [
+   [
+    null,
+    [
+     "2 cups warm water (hot tap water run for a few minutes works)",
+     "¼ cup honey",
+     "1 Tbsp active dry yeast",
+     "2 Tbsp butter, melted",
+     "2 tsp salt",
+     "About 5 cups flour (start with 4 cups and add as needed)"
+    ]
+   ]
+  ],
+  "steps": [
+   [
+    null,
+    [
+     "Combine the warm water, honey, and yeast in a large bowl (or stand-mixer bowl). Stir lightly and let sit 10 minutes, until bubbly and foamy.",
+     "Add the melted butter, salt, and 4 cups flour. Mix on low speed until combined.",
+     "Gradually add the remaining flour, ½ cup at a time, until the dough is no longer sticky. Optional: knead on the counter or in the mixer 3–5 minutes more.",
+     "Transfer the dough to a lightly greased bowl, cover, and let rise 1 hour.",
+     "Lightly grease two loaf pans. Punch down the dough and divide it into two equal portions.",
+     "Shape each portion into a rectangle, roll it into a loaf, tuck in the ends, and place seam side down in the pans.",
+     "Cover and let rise another hour.",
+     "Bake at 350°F for about 30 minutes, until golden brown.",
+     "Cool in the pans 10 minutes, then move to a rack and cool about 1 hour before slicing."
+    ]
+   ]
+  ],
+  "notes": [
+   "Heat the oven to 350°F toward the end of the second rise."
+  ],
+  "chart": {
+   "pre": "Grease <b>2 loaf pans</b>. Heat oven to <b>350°F</b> near the end of the second rise.",
+   "rows": [
+    "<b>2 cups</b> warm water",
+    "<b>¼ cup</b> honey",
+    "<b>1 Tbsp</b> active dry yeast",
+    "<b>2 Tbsp</b> butter, melted",
+    "<b>2 tsp</b> salt",
+    "<b>4 cups</b> flour",
+    "Up to <b>1 cup</b> more flour"
+   ],
+   "ops": [
+    [
+     "stir lightly; sit 10 min until foamy",
+     0,
+     2,
+     1,
+     1
+    ],
+    [
+     "mix on low until combined",
+     0,
+     5,
+     2,
+     2
+    ],
+    [
+     "add ½ cup at a time until not sticky; knead 3–5 min (optional)",
+     0,
+     6,
+     3,
+     3
+    ],
+    [
+     "greased bowl; cover; rise 1 hr",
+     0,
+     6,
+     4,
+     4
+    ],
+    [
+     "punch down; halve; shape loaves; seam down in pans",
+     0,
+     6,
+     5,
+     5
+    ],
+    [
+     "cover; rise 1 hr",
+     0,
+     6,
+     6,
+     6
+    ],
+    [
+     "bake ~30 min until golden",
+     0,
+     6,
+     7,
+     7
+    ],
+    [
+     "cool 10 min in pans, then ~1 hr on rack",
+     0,
+     6,
+     8,
+     8
+    ]
+   ]
+  },
+  "yield": "2 loaves"
  }
 ];
