@@ -3787,6 +3787,7 @@ window.RECIPES = [
     ]
    ]
   },
-  "yield": "2 loaves"
+  "yield": "2 loaves",
+  "photo": "img/honey-sandwich-bread.jpg"
  }
 ];
