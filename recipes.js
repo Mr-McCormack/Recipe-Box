@@ -3789,5 +3789,90 @@ window.RECIPES = [
   },
   "yield": "2 loaves",
   "photo": "img/honey-sandwich-bread.jpg"
+ },
+ {
+  "id": "jalapeno-poppers",
+  "title": "Jalapeño Poppers",
+  "category": "Appetizers & Snacks",
+  "source": "From the kitchen of Tracy Stumpf",
+  "url": "",
+  "time": "Prep 45 min · Total 1 hr 20 min",
+  "ingredients": [
+   [
+    null,
+    [
+     "1 package (16 oz) regular sausage",
+     "2 packages cream cheese",
+     "Parmesan flakes",
+     "Oregano, to taste",
+     "About 25 jalapeños"
+    ]
+   ]
+  ],
+  "steps": [
+   [
+    null,
+    [
+     "Brown the sausage.",
+     "Mix the sausage with the cream cheese and Parmesan. Add oregano to taste.",
+     "Halve the jalapeños and remove the seeds. (Add some seeds to the mix for extra heat.)",
+     "Stuff the jalapeño halves with the mix and place them on a cookie sheet. (They can go in the fridge overnight at this point.)",
+     "Bake at 375°F for about 35–40 minutes, until golden brown."
+    ]
+   ]
+  ],
+  "notes": [
+   "Make ahead: stuff the poppers, cover, and refrigerate overnight, then bake.",
+   "Wear gloves when seeding the jalapeños, and keep your hands away from your eyes."
+  ],
+  "chart": {
+   "pre": "Oven <b>375°F</b>. Wear gloves for the jalapeños.",
+   "rows": [
+    "<b>16 oz</b> regular sausage",
+    "<b>2 pkgs</b> cream cheese",
+    "Parmesan flakes",
+    "Oregano, to taste",
+    "<b>~25</b> jalapeños"
+   ],
+   "ops": [
+    [
+     "brown",
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     "mix",
+     0,
+     3,
+     2,
+     2
+    ],
+    [
+     "halve; remove seeds (add some to mix for heat)",
+     4,
+     4,
+     1,
+     2
+    ],
+    [
+     "stuff halves; set on cookie sheet (can chill overnight)",
+     0,
+     4,
+     3,
+     3
+    ],
+    [
+     "bake 35–40 min until golden brown",
+     0,
+     4,
+     4,
+     4
+    ]
+   ]
+  },
+  "yield": "About 50 popper halves",
+  "photo": "img/jalapeno-poppers.jpg"
  }
 ];
