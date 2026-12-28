@@ -858,6 +858,9 @@
     ]
    ]
   },
+  "main": [
+   "Chicken thighs"
+  ],
   "yield": "4–6 servings"
  },
  {
@@ -1157,6 +1160,9 @@
     ]
    ]
   },
+  "main": [
+   "Chicken breasts"
+  ],
   "yield": "9–10 kebabs"
  },
  {
@@ -1326,6 +1332,9 @@
     ]
    ]
   },
+  "main": [
+   "Ground beef"
+  ],
   "yield": "6–8 servings"
  },
  {
@@ -1422,6 +1431,9 @@
     ]
    ]
   },
+  "main": [
+   "Mixed vegetables"
+  ],
   "yield": "4 servings"
  },
  {
@@ -1533,6 +1545,9 @@
     ]
    ]
   },
+  "main": [
+   "Tomatoes"
+  ],
   "yield": "6 servings"
  },
  {
@@ -1630,6 +1645,9 @@
     ]
    ]
   },
+  "main": [
+   "Chicken breasts"
+  ],
   "yield": "4 servings"
  },
  {
@@ -1721,6 +1739,9 @@
     ]
    ]
   },
+  "main": [
+   "Plantains"
+  ],
   "yield": "2 servings"
  },
  {
@@ -1803,6 +1824,10 @@
     ]
    ]
   },
+  "main": [
+   "Ground beef",
+   "Ground turkey"
+  ],
   "yield": "4 servings"
  },
  {
@@ -1954,6 +1979,9 @@
     ]
    ]
   },
+  "main": [
+   "Mushrooms"
+  ],
   "yield": "6 servings"
  },
  {
@@ -2079,6 +2107,10 @@
     ]
    ]
   },
+  "main": [
+   "Ground beef",
+   "Sausage"
+  ],
   "yield": "12 servings"
  },
  {
@@ -2194,6 +2226,9 @@
     ]
    ]
   },
+  "main": [
+   "Ground beef"
+  ],
   "yield": "4 servings"
  },
  {
@@ -2318,6 +2353,9 @@
     ]
    ]
   },
+  "main": [
+   "Mushrooms"
+  ],
   "yield": "6 servings"
  },
  {
@@ -2416,6 +2454,9 @@
     ]
    ]
   },
+  "main": [
+   "Cooked chicken"
+  ],
   "yield": "Two 9-inch pies (8 servings)"
  },
  {
@@ -2554,6 +2595,10 @@
     ]
    ]
   },
+  "main": [
+   "Ground beef",
+   "Sausage"
+  ],
   "yield": "4 servings"
  },
  {
@@ -2756,6 +2801,9 @@
    "Christmas Dinner",
    "Gluten-free"
   ],
+  "main": [
+   "Potatoes"
+  ],
   "yield": "8–10 servings",
   "photo": "img/dauphinoise-potatoes.jpg"
  },
@@ -2849,6 +2897,9 @@
     ]
    ]
   },
+  "main": [
+   "Brussels sprouts"
+  ],
   "yield": "8 servings"
  },
  {
@@ -2952,6 +3003,9 @@
     ]
    ]
   },
+  "main": [
+   "Carrots"
+  ],
   "yield": "8 servings"
  },
  {
@@ -3399,6 +3453,11 @@
     ]
    ]
   },
+  "main": [
+   "Sausage",
+   "Eggs",
+   "Potatoes"
+  ],
   "yield": "10 servings",
   "photo": "img/crock-pot-breakfast-casserole.jpg"
  },
@@ -3543,6 +3602,9 @@
     ]
    ]
   },
+  "main": [
+   "Ground pork"
+  ],
   "yield": "About 20 rolls (5 per pastry sheet)"
  },
  {
@@ -3675,6 +3737,9 @@
     ]
    ]
   },
+  "main": [
+   "Steak"
+  ],
   "yield": "About 4–6 servings"
  },
  {
@@ -3871,6 +3936,9 @@
     ]
    ]
   },
+  "main": [
+   "Sausage"
+  ],
   "yield": "About 50 popper halves",
   "photo": "img/jalapeno-poppers.jpg"
  }

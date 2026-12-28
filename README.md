@@ -18,3 +18,5 @@ On an iPad or iPhone, open the site in Safari and use **Share → Add to Home Sc
 
 ## Adding a recipe
 Add an entry to `recipes.js` (and `tools/recipes.json`). Chart operations are `[text, firstRow, lastRow, firstCol, lastCol]`. Rows are the ingredient rows in order of use, and columns count from 1 left to right. Each ingredient cell stretches right until its first operation.
+
+To put a recipe under the **Main ingredient** filter, give it a `main` list, for example `"main": ["Ground beef"]`. Proteins are listed first, in the order set by `PROTEIN_ORDER` in `index.html`.

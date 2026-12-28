@@ -42,6 +42,20 @@ header.top h1 a{color:inherit;text-decoration:none}
 .tg.gf{background:#e3efe0;color:#2e6b2f}
 @media (prefers-color-scheme: dark){.tg.gf{background:#24361f;color:#9fd49a}}
 .chip.tag{border-style:dashed}
+.mainrow{display:flex;gap:10px;align-items:flex-start;margin:-8px 0 16px}
+.mainrow .lbl{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700;padding-top:9px;white-space:nowrap}
+.mchips{margin:0}
+.chip.m{font-size:14px;padding:6px 12px}
+.chip.m .n{opacity:.6;font-size:12px;margin-left:2px}
+.chip.m[aria-pressed=true]{background:#5b6b2e;border-color:#5b6b2e;color:#fff}
+.mline{font-size:13.5px;color:var(--muted);margin-top:6px}
+a.mi{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:#e9edd9;color:#4a5824;text-decoration:none;margin:2px 4px 2px 0}
+@media (prefers-color-scheme: dark){a.mi{background:#2f3520;color:#c9d79b}.chip.m[aria-pressed=true]{background:#7d9140;border-color:#7d9140}}
+.clr{border:0;background:none;color:var(--accent);text-decoration:underline;cursor:pointer;font-size:14px;padding:0 4px}
+.more{margin-top:26px}
+.more h4{margin-bottom:6px}
+.more ul{margin:0;padding-left:20px}
+@media (max-width:600px){.mainrow{flex-direction:column;gap:4px;margin-top:-4px}.mainrow .lbl{padding-top:0}.chips{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin-right:-18px;padding-right:18px;padding-bottom:2px}.chips::-webkit-scrollbar{display:none}.chip{flex:0 0 auto}.mainrow .chips{width:100%}}
 .rcard .cat{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:700}
 .rcard h3{font:700 21px/1.2 var(--serif);margin:4px 0 6px}
 .rcard .m{font-size:14px;color:var(--muted)}
@@ -119,7 +133,16 @@ const store = {
   get(k,d){ try{ const v=localStorage.getItem(k); return v==null?d:JSON.parse(v);}catch(e){return d;} },
   set(k,v){ try{ localStorage.setItem(k,JSON.stringify(v)); }catch(e){} }
 };
-let state = { q:'', cat: store.get('rb.cat','All') };
+let state = { q:'', cat: store.get('rb.cat','All'), main: store.get('rb.main','') };
+const PROTEIN_ORDER = ['Chicken breasts','Chicken thighs','Cooked chicken','Ground beef','Steak','Ground pork','Sausage','Ground turkey','Eggs'];
+const mainCount = {}; R.forEach(r=>(r.main||[]).forEach(m=>mainCount[m]=(mainCount[m]||0)+1));
+const mains = Object.keys(mainCount).sort((a,b)=>{
+  const ia=PROTEIN_ORDER.indexOf(a), ib=PROTEIN_ORDER.indexOf(b);
+  if(ia>=0||ib>=0) return (ia<0?99:ia)-(ib<0?99:ib);
+  return a.localeCompare(b);
+});
+if(state.main && !mainCount[state.main]) state.main='';
+const mainLink = m => `<a class="mi" href="#/i/${encodeURIComponent(m)}">${esc(m)}</a>`;
 let wakeLock = null;
 
 function meta(r){ return [r.source, r.yield, r.time].filter(Boolean).join(' · '); }
@@ -130,6 +153,7 @@ function home(){
   <header class="top"><h1><a href="#/">Recipe Box</a></h1></header>
   <input class="search" id="q" type="search" placeholder="Search recipes or ingredients…" value="${esc(state.q)}" autocomplete="off">
   <div class="chips" id="chips">${['All',...tags,...cats].map(c=>`<button class="chip${tags.includes(c)?' tag':''}" data-c="${esc(c)}" aria-pressed="${c===state.cat}">${esc(c)}</button>`).join('')}</div>
+  <div class="mainrow"><span class="lbl">Main ingredient</span><div class="chips mchips" id="mchips">${mains.map(m=>`<button class="chip m" data-m="${esc(m)}" aria-pressed="${m===state.main}">${esc(m)} <span class="n">${mainCount[m]}</span></button>`).join('')}</div></div>
   <div class="count" id="count"></div>
   <div class="grid" id="grid"></div>
   <footer>${R.length} recipes · Tap a recipe, then use Chart or List view.</footer>`;
@@ -141,7 +165,14 @@ function home(){
     document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed', x===b));
     renderGrid();
   });
+  document.getElementById('mchips').addEventListener('click', e=>{
+    const b=e.target.closest('.chip'); if(!b) return;
+    state.main = state.main===b.dataset.m ? '' : b.dataset.m; store.set('rb.main',state.main);
+    document.querySelectorAll('#mchips .chip').forEach(x=>x.setAttribute('aria-pressed', x.dataset.m===state.main));
+    renderGrid();
+  });
   renderGrid();
+  document.querySelectorAll('.chips').forEach(c=>{ const on=c.querySelector('.chip[aria-pressed=true]'); if(on && c.scrollWidth>c.clientWidth) c.scrollLeft=on.offsetLeft-c.offsetLeft-20; });
 }
 
 function hay(r){
@@ -149,14 +180,15 @@ function hay(r){
 }
 function renderGrid(){
   const terms = state.q.toLowerCase().split(/\s+/).filter(Boolean);
-  const list = R.filter(r => inGroup(r,state.cat) && terms.every(t=>hay(r).includes(t)))
+  const list = R.filter(r => inGroup(r,state.cat) && (!state.main || (r.main||[]).includes(state.main)) && terms.every(t=>hay(r).includes(t)))
                 .sort((a,b)=>a.title.localeCompare(b.title));
-  document.getElementById('count').textContent = list.length===R.length ? '' : `${list.length} of ${R.length}`;
+  document.getElementById('count').innerHTML = list.length===R.length ? '' : `${list.length} of ${R.length}`+(state.main?` · made with <b>${esc(state.main)}</b> <button class="clr" id="clrm">clear</button>`:'');
+  const cl=document.getElementById('clrm'); if(cl) cl.onclick=()=>{ state.main=''; store.set('rb.main',''); document.querySelectorAll('#mchips .chip').forEach(x=>x.setAttribute('aria-pressed','false')); renderGrid(); };
   document.getElementById('grid').innerHTML = list.length ? list.map(r=>`
     <a class="rcard" href="#/r/${r.id}">${r.photo?`<img class="ph" src="${r.photo}" alt="" loading="lazy">`:''}
       <div class="cat">${esc(r.category)}</div>
       <h3>${esc(r.title)}</h3>
-      <div class="m">${esc([r.yield, r.time].filter(Boolean).join(' · '))}</div>${(r.tags||[]).length?`<div class="tags">${r.tags.map(t=>`<span class="tg${t==='Gluten-free'?' gf':''}">${esc(t)}</span>`).join('')}</div>`:''}
+      <div class="m">${esc([r.yield, r.time].filter(Boolean).join(' · '))}</div>${(r.main||[]).length?`<div class="mline">Main: ${r.main.map(esc).join(', ')}</div>`:''}${(r.tags||[]).length?`<div class="tags">${r.tags.map(t=>`<span class="tg${t==='Gluten-free'?' gf':''}">${esc(t)}</span>`).join('')}</div>`:''}
     </a>`).join('') : `<div class="empty">No recipes match.</div>`;
 }
 
@@ -190,7 +222,7 @@ function recipe(id){
   const notes = r.notes.length?`<div class="notes"><b>Notes</b><ul>${r.notes.map(n=>`<li>${esc(n)}</li>`).join('')}</ul></div>`:'';
   app.innerHTML = `
     <a class="back" href="#/">← All recipes</a>
-    <div class="rhead"><h2>${esc(r.title)}</h2><div class="m">${esc(meta(r))}</div>${(r.tags||[]).length?`<div class="tags">${r.tags.map(t=>`<span class="tg${t==='Gluten-free'?' gf':''}">${esc(t)}</span>`).join('')}</div>`:''}${r.photo?`<img class="hero" src="${r.photo}" alt="${esc(r.title)}">`:''}</div>
+    <div class="rhead"><h2>${esc(r.title)}</h2><div class="m">${esc(meta(r))}</div>${(r.tags||[]).length?`<div class="tags">${r.tags.map(t=>`<span class="tg${t==='Gluten-free'?' gf':''}">${esc(t)}</span>`).join('')}</div>`:''}${(r.main||[]).length?`<div class="mline">Main ingredient: ${r.main.map(mainLink).join(' ')}</div>`:''}${r.photo?`<img class="hero" src="${r.photo}" alt="${esc(r.title)}">`:''}</div>
     <div class="toolbar">
       <div class="seg"><button data-v="list" aria-pressed="${view==='list'}">List</button><button data-v="chart" aria-pressed="${view==='chart'}">Chart</button></div>
       <button class="tbtn" id="awake" title="Keep the screen from sleeping">☀︎ Keep awake</button>
@@ -207,13 +239,13 @@ function recipe(id){
       body.innerHTML = (r.chart.pre?`<div class="pre"><b>First:</b> ${r.chart.pre}</div>`:'<div style="height:12px"></div>')+
         `<div class="chartwrap">${chartHTML(r)}</div>`+
         (r.chart.post?`<div class="post"><b>Tip:</b> ${esc(r.chart.post)}</div>`:'')+
-        `<div class="hint">Read left to right. Tap a box to mark it done.</div>`+notes+src();
+        `<div class="hint">Read left to right. Tap a box to mark it done.</div>`+notes+more()+src();
       const cc=store.get('rb.cc.'+id,{});
       body.querySelectorAll('td[data-k]').forEach(td=>{ if(cc[td.dataset.k]) td.classList.add('on');
         td.addEventListener('click',()=>{ const k=td.dataset.k; cc[k]=!cc[k]; td.classList.toggle('on',cc[k]); store.set('rb.cc.'+id,cc); }); });
     } else {
       body.innerHTML = `<div class="cols"><section><h4>Ingredients</h4>${ing}<div class="hint">Tap to check off.</div></section>
-        <section><h4>Instructions</h4>${steps}<div class="hint">Tap a step to mark where you are.</div></section></div>`+notes+src();
+        <section><h4>Instructions</h4>${steps}<div class="hint">Tap a step to mark where you are.</div></section></div>`+notes+more()+src();
       body.querySelectorAll('ul.ing li').forEach(li=>li.addEventListener('click',()=>{
         const k=li.dataset.k; ck[k]=!ck[k]; li.classList.toggle('on',ck[k]); li.querySelector('.bx').textContent=ck[k]?'✓':''; store.set('rb.ck.'+id,ck); }));
       const cur=store.get('rb.step.'+id,-1);
@@ -222,6 +254,11 @@ function recipe(id){
       mark(cur);
       all.forEach(li=>li.addEventListener('click',()=>{ let s=+li.dataset.s; if(store.get('rb.step.'+id,-1)===s) s=-1; store.set('rb.step.'+id,s); mark(s); }));
     }
+  }
+  function more(){
+    const ms=r.main||[]; if(!ms.length) return '';
+    return ms.map(m=>{ const o=R.filter(x=>x.id!==r.id&&(x.main||[]).includes(m)).sort((a,b)=>a.title.localeCompare(b.title));
+      return o.length?`<div class="more"><h4>More with ${esc(m.toLowerCase())}</h4><ul>${o.map(x=>`<li><a href="#/r/${x.id}">${esc(x.title)}</a></li>`).join('')}</ul></div>`:''; }).join('');
   }
   function src(){ return `<div class="src">Source: ${r.url?`<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.source)}</a>`:esc(r.source)}</div>`; }
   document.querySelector('.seg').addEventListener('click',e=>{const b=e.target.closest('button'); if(b) draw(b.dataset.v);});
@@ -254,7 +291,9 @@ document.addEventListener('visibilitychange', async ()=>{
 
 function route(){
   const m=location.hash.match(/^#\/r\/([\w-]+)/);
-  if(m) recipe(m[1]); else home();
+  const i=location.hash.match(/^#\/i\/(.+)$/);
+  if(m) recipe(m[1]);
+  else { if(i){ state.main=decodeURIComponent(i[1]); state.cat='All'; state.q=''; store.set('rb.main',state.main); store.set('rb.cat','All'); history.replaceState(null,'','#/'); } home(); window.scrollTo(0,0); }
 }
 window.addEventListener('hashchange',route);
 route();

@@ -859,6 +859,9 @@ window.RECIPES = [
     ]
    ]
   },
+  "main": [
+   "Chicken thighs"
+  ],
   "yield": "4–6 servings"
  },
  {
@@ -1158,6 +1161,9 @@ window.RECIPES = [
     ]
    ]
   },
+  "main": [
+   "Chicken breasts"
+  ],
   "yield": "9–10 kebabs"
  },
  {
@@ -1327,6 +1333,9 @@ window.RECIPES = [
     ]
    ]
   },
+  "main": [
+   "Ground beef"
+  ],
   "yield": "6–8 servings"
  },
  {
@@ -1423,6 +1432,9 @@ window.RECIPES = [
     ]
    ]
   },
+  "main": [
+   "Mixed vegetables"
+  ],
   "yield": "4 servings"
  },
  {
@@ -1534,6 +1546,9 @@ window.RECIPES = [
     ]
    ]
   },
+  "main": [
+   "Tomatoes"
+  ],
   "yield": "6 servings"
  },
  {
@@ -1631,6 +1646,9 @@ window.RECIPES = [
     ]
    ]
   },
+  "main": [
+   "Chicken breasts"
+  ],
   "yield": "4 servings"
  },
  {
@@ -1722,6 +1740,9 @@ window.RECIPES = [
     ]
    ]
   },
+  "main": [
+   "Plantains"
+  ],
   "yield": "2 servings"
  },
  {
@@ -1804,6 +1825,10 @@ window.RECIPES = [
     ]
    ]
   },
+  "main": [
+   "Ground beef",
+   "Ground turkey"
+  ],
   "yield": "4 servings"
  },
  {
@@ -1955,6 +1980,9 @@ window.RECIPES = [
     ]
    ]
   },
+  "main": [
+   "Mushrooms"
+  ],
   "yield": "6 servings"
  },
  {
@@ -2080,6 +2108,10 @@ window.RECIPES = [
     ]
    ]
   },
+  "main": [
+   "Ground beef",
+   "Sausage"
+  ],
   "yield": "12 servings"
  },
  {
@@ -2195,6 +2227,9 @@ window.RECIPES = [
     ]
    ]
   },
+  "main": [
+   "Ground beef"
+  ],
   "yield": "4 servings"
  },
  {
@@ -2319,6 +2354,9 @@ window.RECIPES = [
     ]
    ]
   },
+  "main": [
+   "Mushrooms"
+  ],
   "yield": "6 servings"
  },
  {
@@ -2417,6 +2455,9 @@ window.RECIPES = [
     ]
    ]
   },
+  "main": [
+   "Cooked chicken"
+  ],
   "yield": "Two 9-inch pies (8 servings)"
  },
  {
@@ -2555,6 +2596,10 @@ window.RECIPES = [
     ]
    ]
   },
+  "main": [
+   "Ground beef",
+   "Sausage"
+  ],
   "yield": "4 servings"
  },
  {
@@ -2757,6 +2802,9 @@ window.RECIPES = [
    "Christmas Dinner",
    "Gluten-free"
   ],
+  "main": [
+   "Potatoes"
+  ],
   "yield": "8–10 servings",
   "photo": "img/dauphinoise-potatoes.jpg"
  },
@@ -2850,6 +2898,9 @@ window.RECIPES = [
     ]
    ]
   },
+  "main": [
+   "Brussels sprouts"
+  ],
   "yield": "8 servings"
  },
  {
@@ -2953,6 +3004,9 @@ window.RECIPES = [
     ]
    ]
   },
+  "main": [
+   "Carrots"
+  ],
   "yield": "8 servings"
  },
  {
@@ -3400,6 +3454,11 @@ window.RECIPES = [
     ]
    ]
   },
+  "main": [
+   "Sausage",
+   "Eggs",
+   "Potatoes"
+  ],
   "yield": "10 servings",
   "photo": "img/crock-pot-breakfast-casserole.jpg"
  },
@@ -3544,6 +3603,9 @@ window.RECIPES = [
     ]
    ]
   },
+  "main": [
+   "Ground pork"
+  ],
   "yield": "About 20 rolls (5 per pastry sheet)"
  },
  {
@@ -3676,6 +3738,9 @@ window.RECIPES = [
     ]
    ]
   },
+  "main": [
+   "Steak"
+  ],
   "yield": "About 4–6 servings"
  },
  {
@@ -3872,6 +3937,9 @@ window.RECIPES = [
     ]
    ]
   },
+  "main": [
+   "Sausage"
+  ],
   "yield": "About 50 popper halves",
   "photo": "img/jalapeno-poppers.jpg"
  }
