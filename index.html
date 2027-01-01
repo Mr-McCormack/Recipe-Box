@@ -118,7 +118,7 @@ footer{margin-top:40px;color:var(--muted);font-size:13px;text-align:center}
 </head>
 <body>
 <div class="wrap" id="app"></div>
-<script src="recipes.js"></script>
+<script src="recipes.js?v=1798844050"></script>
 <script>
 (function(){
 const R = window.RECIPES || [];
@@ -133,7 +133,7 @@ const store = {
   get(k,d){ try{ const v=localStorage.getItem(k); return v==null?d:JSON.parse(v);}catch(e){return d;} },
   set(k,v){ try{ localStorage.setItem(k,JSON.stringify(v)); }catch(e){} }
 };
-let state = { q:'', cat: store.get('rb.cat','All'), main: store.get('rb.main','') };
+let state = { q:'', cat: store.get('rb.cat','All'), main: '' };
 const PROTEIN_ORDER = ['Chicken breasts','Chicken thighs','Cooked chicken','Ground beef','Steak','Ground pork','Sausage','Ground turkey','Eggs'];
 const mainCount = {}; R.forEach(r=>(r.main||[]).forEach(m=>mainCount[m]=(mainCount[m]||0)+1));
 const mains = Object.keys(mainCount).sort((a,b)=>{
@@ -167,7 +167,7 @@ function home(){
   });
   document.getElementById('mchips').addEventListener('click', e=>{
     const b=e.target.closest('.chip'); if(!b) return;
-    state.main = state.main===b.dataset.m ? '' : b.dataset.m; store.set('rb.main',state.main);
+    state.main = state.main===b.dataset.m ? '' : b.dataset.m;
     document.querySelectorAll('#mchips .chip').forEach(x=>x.setAttribute('aria-pressed', x.dataset.m===state.main));
     renderGrid();
   });
@@ -183,7 +183,7 @@ function renderGrid(){
   const list = R.filter(r => inGroup(r,state.cat) && (!state.main || (r.main||[]).includes(state.main)) && terms.every(t=>hay(r).includes(t)))
                 .sort((a,b)=>a.title.localeCompare(b.title));
   document.getElementById('count').innerHTML = list.length===R.length ? '' : `${list.length} of ${R.length}`+(state.main?` · made with <b>${esc(state.main)}</b> <button class="clr" id="clrm">clear</button>`:'');
-  const cl=document.getElementById('clrm'); if(cl) cl.onclick=()=>{ state.main=''; store.set('rb.main',''); document.querySelectorAll('#mchips .chip').forEach(x=>x.setAttribute('aria-pressed','false')); renderGrid(); };
+  const cl=document.getElementById('clrm'); if(cl) cl.onclick=()=>{ state.main=''; document.querySelectorAll('#mchips .chip').forEach(x=>x.setAttribute('aria-pressed','false')); renderGrid(); };
   document.getElementById('grid').innerHTML = list.length ? list.map(r=>`
     <a class="rcard" href="#/r/${r.id}">${r.photo?`<img class="ph" src="${r.photo}" alt="" loading="lazy">`:''}
       <div class="cat">${esc(r.category)}</div>
@@ -293,7 +293,7 @@ function route(){
   const m=location.hash.match(/^#\/r\/([\w-]+)/);
   const i=location.hash.match(/^#\/i\/(.+)$/);
   if(m) recipe(m[1]);
-  else { if(i){ state.main=decodeURIComponent(i[1]); state.cat='All'; state.q=''; store.set('rb.main',state.main); store.set('rb.cat','All'); history.replaceState(null,'','#/'); } home(); window.scrollTo(0,0); }
+  else { if(i){ state.main=decodeURIComponent(i[1]); state.cat='All'; state.q=''; store.set('rb.cat','All'); history.replaceState(null,'','#/'); } home(); window.scrollTo(0,0); }
 }
 window.addEventListener('hashchange',route);
 route();
