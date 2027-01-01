@@ -3942,5 +3942,87 @@ window.RECIPES = [
   ],
   "yield": "About 50 popper halves",
   "photo": "img/jalapeno-poppers.jpg"
+ },
+ {
+  "id": "white-gravy",
+  "title": "White Gravy",
+  "category": "Sauces, Dips & Spreads",
+  "source": "The Kitchn",
+  "url": "https://www.thekitchn.com",
+  "yield": "2 cups (6 servings)",
+  "time": "10 min",
+  "ingredients": [
+   [
+    null,
+    [
+     "4 Tbsp (½ stick) unsalted butter",
+     "¼ cup all-purpose flour",
+     "2 cups whole or 2% milk",
+     "½ tsp kosher salt, plus more as needed",
+     "¼ tsp freshly ground black pepper, plus more as needed"
+    ]
+   ]
+  ],
+  "steps": [
+   [
+    null,
+    [
+     "Melt the butter in a medium saucepan over medium-low heat. Add the flour and whisk constantly until the roux smells toasty and turns deep golden, 3–5 minutes. (It thins out a bit as it cooks.)",
+     "Whisking constantly, slowly add the milk ½ cup at a time. It will seize up at first; keep adding milk slowly and whisking, and it will turn smooth and creamy. Whisk in the salt and pepper.",
+     "Keep whisking and cooking until the gravy is as thick as you like, 3–5 minutes. It should fall from a spoon in a thick stream without clumping. Taste and add more salt and pepper as needed."
+    ]
+   ]
+  ],
+  "notes": [
+   "Serve over biscuits, chicken-fried steak, or fried chicken."
+  ],
+  "chart": {
+   "pre": "Medium saucepan. Whisk the whole time.",
+   "rows": [
+    "<b>4 Tbsp</b> unsalted butter",
+    "<b>¼ cup</b> flour",
+    "<b>2 cups</b> whole or 2% milk",
+    "<b>½ tsp</b> kosher salt",
+    "<b>¼ tsp</b> black pepper"
+   ],
+   "ops": [
+    [
+     "melt, med-low",
+     0,
+     0,
+     1,
+     1
+    ],
+    [
+     "whisk 3–5 min until toasty &amp; deep golden",
+     0,
+     1,
+     2,
+     2
+    ],
+    [
+     "whisk in ½ cup at a time (seizes, then smooths)",
+     0,
+     2,
+     3,
+     3
+    ],
+    [
+     "whisk in",
+     0,
+     4,
+     4,
+     4
+    ],
+    [
+     "whisk 3–5 min until it falls in a thick stream; season to taste",
+     0,
+     4,
+     5,
+     5
+    ]
+   ]
+  },
+  "photo": "img/white-gravy.jpg"
  }
 ];
