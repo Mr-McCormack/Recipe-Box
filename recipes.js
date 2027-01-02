@@ -4024,5 +4024,91 @@ window.RECIPES = [
    ]
   },
   "photo": "img/white-gravy.jpg"
+ },
+ {
+  "id": "grandmas-coconut-cake",
+  "title": "Grandma's Coconut Cake",
+  "category": "Desserts",
+  "source": "Grandma's recipe card (made Mom's way)",
+  "url": "",
+  "yield": "One 2-layer 9-inch cake",
+  "time": "Bake per box · chill before serving",
+  "ingredients": [
+   [
+    "Cake",
+    [
+     "1 box butter cake mix (Duncan Hines Butter Golden or Betty Crocker Butter Recipe Yellow), plus the eggs, butter and water the box calls for"
+    ]
+   ],
+   [
+    "Coconut filling & frosting",
+    [
+     "2 cups sugar",
+     "1 (8 oz) container sour cream",
+     "12 oz frozen grated coconut, thawed (two 6-oz packages)",
+     "1½ cups Cool Whip"
+    ]
+   ]
+  ],
+  "steps": [
+   [
+    null,
+    [
+     "Blend the sugar, sour cream and thawed coconut. Cover and chill.",
+     "Mix and bake the cake as directed on the box in two 9-inch pans. Cool completely.",
+     "Set aside 1 cup of the coconut mixture for the frosting.",
+     "Place the first layer on a plate and spread it generously with the rest of the coconut mixture. (The first layer can have more.) Top with the second layer.",
+     "Mix the saved 1 cup coconut mixture with 1½ cups Cool Whip and spread it over the top of the cake.",
+     "Keep the cake refrigerated."
+    ]
+   ]
+  ],
+  "notes": [
+   "Grandma's original: split each cooled layer in half to make 4 thin layers and spread the coconut mixture between all of them. Mom keeps the 2 layers whole, which works better with today's smaller (15.25 oz) cake mix boxes.",
+   "Frozen coconut is not the sweetened flaked coconut from the baking aisle. Look for Birds Eye Tropic Isle (6-oz packs) in the freezer case near the Cool Whip, or frozen grated coconut at Latin and Asian grocery stores.",
+   "With only one filling layer you'll have extra coconut mixture; use it generously in the middle, or stir more into the Cool Whip.",
+   "This is the Southern \"3-day coconut cake\" style: many cooks chill the filling overnight and let the finished cake sit in the fridge a day or more so the filling soaks in."
+  ],
+  "chart": {
+   "pre": "Two <b>9\" pans</b>. Keep the finished cake refrigerated.",
+   "rows": [
+    "<b>2 cups</b> sugar",
+    "<b>8 oz</b> sour cream",
+    "<b>12 oz</b> frozen coconut, thawed",
+    "<b>1 box</b> butter cake mix + what the box calls for",
+    "<b>1½ cups</b> Cool Whip"
+   ],
+   "ops": [
+    [
+     "blend; chill",
+     0,
+     2,
+     1,
+     1
+    ],
+    [
+     "bake as directed; cool",
+     3,
+     3,
+     1,
+     1
+    ],
+    [
+     "save 1 cup filling; spread the rest generously on bottom layer; add top layer",
+     0,
+     3,
+     2,
+     2
+    ],
+    [
+     "mix saved cup into Cool Whip; frost top; refrigerate",
+     0,
+     4,
+     3,
+     3
+    ]
+   ]
+  },
+  "photo": "img/grandmas-coconut-cake.jpg"
  }
 ];
