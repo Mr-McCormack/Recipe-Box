@@ -4110,5 +4110,147 @@ window.RECIPES = [
    ]
   },
   "photo": "img/mam-mas-coconut-cake.jpg"
+ },
+ {
+  "id": "mam-mas-turkey-dressing-giblet-gravy",
+  "title": "Mam-ma’s Turkey, Cornbread Dressing & Giblet Gravy",
+  "category": "Main Dishes",
+  "tags": [
+   "Christmas Dinner"
+  ],
+  "main": [
+   "Turkey"
+  ],
+  "source": "Mam-ma’s & Mom’s recipe book",
+  "url": "",
+  "yield": "1 turkey, one 13×9 pan of dressing, gravy",
+  "time": "Turkey per package directions · dressing bakes at 350°F",
+  "ingredients": [
+   [
+    "Turkey",
+    [
+     "1 whole turkey (giblets and neck removed; save them for the gravy)",
+     "About 1 cup water",
+     "Butter, for the paper"
+    ]
+   ],
+   [
+    "Cornbread dressing",
+    [
+     "1 pan (13×9) cornbread, baked fairly thick, crumbled",
+     "Enough light bread (white sandwich bread) to make it sticky",
+     "1 large onion, chopped and cooked in water",
+     "3 raw eggs",
+     "2 boiled eggs, chopped",
+     "Salt, pepper, sage, and poultry seasoning, to taste",
+     "Chicken broth (plus some water or bouillon cubes if needed)"
+    ]
+   ],
+   [
+    "Giblet gravy",
+    [
+     "Turkey giblets and neck (\"all of the turkey insides\")",
+     "Water, then more broth as needed",
+     "A few boiled eggs, chopped",
+     "A little of the dressing, to thicken",
+     "Salt and poultry seasoning, to taste"
+    ]
+   ]
+  ],
+  "steps": [
+   [
+    "Turkey",
+    [
+     "Line a broiler pan with aluminum foil, set the turkey on it, and pour about 1 cup water into the foil.",
+     "Butter a piece of brown paper and lay it over the turkey, then tent foil over the top. (See the note about the paper.)",
+     "Cook according to the turkey's package instructions.",
+     "Remove the broth from the pan (save it for the gravy), undo the foil, and return the turkey to the oven to brown."
+    ]
+   ],
+   [
+    "Cornbread dressing",
+    [
+     "Crumble the cornbread and add enough light bread to make it sticky.",
+     "Add the cooked onion, the 3 raw eggs, the 2 chopped boiled eggs, and salt, pepper, sage, and poultry seasoning.",
+     "Mix everything with chicken broth, plus some water or bouillon cubes if you need more liquid.",
+     "Spread in a greased pan and bake at 350°F until set and golden."
+    ]
+   ],
+   [
+    "Giblet gravy",
+    [
+     "Cook all of the turkey insides (giblets and neck) in water until tender.",
+     "Chop the meat fine and put it back into the broth. Add more broth to make the amount of gravy you want.",
+     "Add a few chopped boiled eggs and thicken with some of the dressing.",
+     "Sprinkle with a little salt and poultry seasoning."
+    ]
+   ]
+  ],
+  "notes": [
+   "This is a by-feel family recipe, so amounts are as Mam-ma wrote them.",
+   "\"Light bread\" is the old Southern name for white sandwich bread. \"1 – 13×9 pan – sort of thick\" is how much cornbread to make; the Skillet Cornbread in this recipe box works too.",
+   "The card doesn't give a time for the dressing. It's done when it's set in the middle and golden on top, usually around 45 minutes to an hour at 350°F.",
+   "About the brown paper: USDA advises against cooking with brown paper grocery bags, which aren't sanitary and can catch fire or give off fumes. Buttered parchment paper under the foil tent does the same job.",
+   "The turkey broth from the pan is good in both the dressing and the gravy."
+  ],
+  "chart": {
+   "pre": "Turkey method is on the full page. Dressing: greased pan, <b>350°F</b>.",
+   "rows": [
+    "<b>1 pan</b> (13×9) cornbread, crumbled",
+    "Light (white) bread, enough to make it sticky",
+    "<b>1</b> large onion, cooked in water",
+    "<b>3</b> raw eggs + <b>2</b> boiled eggs, chopped",
+    "Salt, pepper, sage, poultry seasoning",
+    "Chicken broth (+ water or bouillon)",
+    "Turkey giblets &amp; neck + water",
+    "A few boiled eggs, chopped",
+    "Salt &amp; poultry seasoning"
+   ],
+   "ops": [
+    [
+     "mix until sticky",
+     0,
+     1,
+     1,
+     1
+    ],
+    [
+     "mix all until moist",
+     0,
+     5,
+     2,
+     2
+    ],
+    [
+     "greased pan; bake until set &amp; golden",
+     0,
+     5,
+     3,
+     3
+    ],
+    [
+     "simmer until tender; chop fine; back into broth + more broth",
+     6,
+     6,
+     1,
+     2
+    ],
+    [
+     "add",
+     6,
+     7,
+     3,
+     3
+    ],
+    [
+     "thicken gravy with a little dressing; season; serve together",
+     0,
+     8,
+     4,
+     4
+    ]
+   ]
+  },
+  "photo": "img/mam-mas-turkey-dressing-giblet-gravy.jpg"
  }
 ];
