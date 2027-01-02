@@ -4116,7 +4116,8 @@ window.RECIPES = [
   "title": "Mam-ma’s Turkey, Cornbread Dressing & Giblet Gravy",
   "category": "Main Dishes",
   "tags": [
-   "Christmas Dinner"
+   "Christmas Dinner",
+   "Thanksgiving Dinner"
   ],
   "main": [
    "Turkey"
